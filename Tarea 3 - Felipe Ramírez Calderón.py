@@ -1,4 +1,3 @@
-# ESCENARIO 5: Diccionario corregido y estructurado jerárquicamente
 mppt_phocos = {
     "0x10": {
         "hardware_source": "PV_ARRAY",
