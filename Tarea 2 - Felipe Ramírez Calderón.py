@@ -1,5 +1,5 @@
 # ESCENARIO 5: Diccionario corregido y estructurado jerárquicamente
-Código corregido monoespaciado 
+
 caudal = 10.0  # Lectura inicial de prueba (L/min)
 
 for ciclo in range(50):
